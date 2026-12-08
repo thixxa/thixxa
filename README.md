@@ -67,6 +67,8 @@ I'm passionate about **Cloud Computing, DevOps, Infrastructure Automation, and P
 
 ## 🏆 Certifications
 
+### 🔷 Amazon Web Services
+
 <div align="center">
 
 <a href="https://www.credly.com/badges/bef9a095-f713-4333-bff4-fc81cb26493d/public_url">
@@ -82,6 +84,8 @@ I'm passionate about **Cloud Computing, DevOps, Infrastructure Automation, and P
 <br/><br/>
 
 ### 🔷 Microsoft Azure
+
+<div align="center">
 
 <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/">
 <img src="./assets/certifications/azure-administrator.png" width="150" alt="Microsoft Certified Azure Administrator Associate" />
