@@ -72,7 +72,7 @@ I'm passionate about **Cloud Computing, DevOps, Infrastructure Automation, and P
 ### ☁️ Amazon Web Services
 
 <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">
-<img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner" />
+<img src="[https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner](https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png)" />
 </a>
 
 <br/><br/>
