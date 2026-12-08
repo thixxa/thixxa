@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=200&section=header&text=THIXXA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Infrastructure%20Engineering&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=200&section=header&text=Thisanda Prasanjana&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Infrastructure%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=42A5F5&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Thixxa+%F0%9F%91%8B;Cloud+%26+DevOps+Enthusiast;Automating+Infrastructure+%26+Deployments;Building+with+AWS+%7C+Azure+%7C+Kubernetes" alt="Typing SVG" />
 
@@ -71,15 +71,15 @@ I'm passionate about **Cloud Computing, DevOps, Infrastructure Automation, and P
 
 ### ☁️ Amazon Web Services
 
-<a href="https://aws.amazon.com/certification/certified-cloud-practitioner/">
-<img src="[https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified Cloud Practitioner](https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png)" />
-</a>
+![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
-<br/><br/>
+![AWS AI Practitioner](https://img.shields.io/badge/AWS-Certified_AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
-<a href="https://aws.amazon.com/certification/certified-ai-practitioner/">
-<img src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS Certified AI Practitioner" />
-</a>
+### 🔷 Microsoft Azure
+
+![Azure Administrator Associate](https://img.shields.io/badge/Microsoft-Azure_Administrator_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+</div>
 
 <br/><br/>
 
