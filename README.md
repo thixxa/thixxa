@@ -8,10 +8,6 @@ img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:15
 
 <br/>
 
-
-\
-
-
 </div>
 
 ---
