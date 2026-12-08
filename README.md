@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=200&section=header&text=THIXXAa&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Infrastructure%20Engineering&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1565C0,100:42A5F5&height=200&section=header&text=THIXXA&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20Infrastructure%20Engineering&descAlignY=60&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=42A5F5&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Thixxa+%F0%9F%91%8B;Cloud+%26+DevOps+Enthusiast;Automating+Infrastructure+%26+Deployments;Building+with+AWS+%7C+Azure+%7C+Kubernetes" alt="Typing SVG" />
 
@@ -140,16 +140,6 @@ I'm passionate about **Cloud Computing, DevOps, Infrastructure Automation, and P
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=thixxa&theme=tokyonight&hide_border=true&background=0D1117&ring=42A5F5&fire=42A5F5&currStreakLabel=42A5F5" width="70%" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thixxa&bg_color=0D1117&color=42A5F5&line=1565C0&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
 </div>
 
